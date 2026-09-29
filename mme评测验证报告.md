@@ -91,3 +91,14 @@ The markdown format results is as below:
 
 [2026-09-29 03:16:45,648] [ais_bench] [INFO] write markdown summary to /workspace/benchmark/outputs/default/20260929_030211/summary/summary_20260929_030211.md
 ```
+
+官方评测脚本：
+```
+root@ascend910c-05:/workspace/benchmark# python calculation.py --results_dir outputs/default/20260929_030211/results/vllm-api-general-chat/mme_results
+=========== Perception ===========
+total score: 130.0 
+
+         artwork  score: 130.0
+
+
+```
